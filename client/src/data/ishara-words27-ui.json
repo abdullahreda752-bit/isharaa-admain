@@ -1,0 +1,248 @@
+{
+  "note": "27 model outputs -> 23 display meanings (the 4 duplicate pairs from the two sources). Index order matches models/words/model.json. Sum the probabilities of every index that shares a `group` before thresholding. 'I am sorry' is kept separate: it is its own class inside the same source, so it is probably a different sign - decide from the UI.",
+  "classes": [
+    {
+      "index": 0,
+      "id": "Alhamdulillah",
+      "en": "Alhamdulillah",
+      "ar": "الحمد لله",
+      "group": "Alhamdulillah",
+      "display_ar": "الحمد لله",
+      "display_en": "Alhamdulillah"
+    },
+    {
+      "index": 1,
+      "id": "Good bye",
+      "en": "Good bye",
+      "ar": "مع السلامة",
+      "group": "Good bye",
+      "display_ar": "مع السلامة",
+      "display_en": "Good bye"
+    },
+    {
+      "index": 2,
+      "id": "Good evening",
+      "en": "Good evening",
+      "ar": "مساء الخير",
+      "group": "Good evening",
+      "display_ar": "مساء الخير",
+      "display_en": "Good evening"
+    },
+    {
+      "index": 3,
+      "id": "Good morning",
+      "en": "Good morning",
+      "ar": "صباح الخير",
+      "group": "Good morning",
+      "display_ar": "صباح الخير",
+      "display_en": "Good morning"
+    },
+    {
+      "index": 4,
+      "id": "How are you",
+      "en": "How are you",
+      "ar": "إزيك",
+      "group": "howareyou",
+      "display_ar": "إزيك",
+      "display_en": "How are you"
+    },
+    {
+      "index": 5,
+      "id": "I am fine",
+      "en": "I am fine",
+      "ar": "أنا بخير",
+      "group": "fine",
+      "display_ar": "بخير",
+      "display_en": "Fine"
+    },
+    {
+      "index": 6,
+      "id": "I am pleased to meet you",
+      "en": "Pleased to meet you",
+      "ar": "تشرفت بمعرفتك",
+      "group": "I am pleased to meet you",
+      "display_ar": "تشرفت بمعرفتك",
+      "display_en": "Pleased to meet you"
+    },
+    {
+      "index": 7,
+      "id": "I am sorry",
+      "en": "I am sorry",
+      "ar": "أنا آسف",
+      "group": "I am sorry",
+      "display_ar": "أنا آسف",
+      "display_en": "I am sorry"
+    },
+    {
+      "index": 8,
+      "id": "Not bad",
+      "en": "Not bad",
+      "ar": "مش وحش",
+      "group": "Not bad",
+      "display_ar": "مش وحش",
+      "display_en": "Not bad"
+    },
+    {
+      "index": 9,
+      "id": "Salam aleikum",
+      "en": "Salam aleikum",
+      "ar": "السلام عليكم",
+      "group": "Salam aleikum",
+      "display_ar": "السلام عليكم",
+      "display_en": "Salam aleikum"
+    },
+    {
+      "index": 10,
+      "id": "Sorry",
+      "en": "Sorry",
+      "ar": "آسف",
+      "group": "sorry",
+      "display_ar": "آسف",
+      "display_en": "Sorry"
+    },
+    {
+      "index": 11,
+      "id": "Thanks",
+      "en": "Thanks",
+      "ar": "شكرًا",
+      "group": "thanks",
+      "display_ar": "شكرًا",
+      "display_en": "Thanks"
+    },
+    {
+      "index": 12,
+      "id": "club",
+      "en": "Club",
+      "ar": "نادي",
+      "group": "club",
+      "display_ar": "نادي",
+      "display_en": "Club"
+    },
+    {
+      "index": 13,
+      "id": "father",
+      "en": "Father",
+      "ar": "أب",
+      "group": "father",
+      "display_ar": "أب",
+      "display_en": "Father"
+    },
+    {
+      "index": 14,
+      "id": "fine",
+      "en": "Fine",
+      "ar": "بخير",
+      "group": "fine",
+      "display_ar": "بخير",
+      "display_en": "Fine"
+    },
+    {
+      "index": 15,
+      "id": "help",
+      "en": "Help",
+      "ar": "مساعدة",
+      "group": "help",
+      "display_ar": "مساعدة",
+      "display_en": "Help"
+    },
+    {
+      "index": 16,
+      "id": "hospital",
+      "en": "Hospital",
+      "ar": "مستشفى",
+      "group": "hospital",
+      "display_ar": "مستشفى",
+      "display_en": "Hospital"
+    },
+    {
+      "index": 17,
+      "id": "howareyou",
+      "en": "How are you",
+      "ar": "إزيك",
+      "group": "howareyou",
+      "display_ar": "إزيك",
+      "display_en": "How are you"
+    },
+    {
+      "index": 18,
+      "id": "learn",
+      "en": "Learn",
+      "ar": "أتعلم",
+      "group": "learn",
+      "display_ar": "أتعلم",
+      "display_en": "Learn"
+    },
+    {
+      "index": 19,
+      "id": "love",
+      "en": "Love",
+      "ar": "حب",
+      "group": "love",
+      "display_ar": "حب",
+      "display_en": "Love"
+    },
+    {
+      "index": 20,
+      "id": "mother",
+      "en": "Mother",
+      "ar": "أم",
+      "group": "mother",
+      "display_ar": "أم",
+      "display_en": "Mother"
+    },
+    {
+      "index": 21,
+      "id": "need",
+      "en": "I need",
+      "ar": "محتاج",
+      "group": "need",
+      "display_ar": "محتاج",
+      "display_en": "I need"
+    },
+    {
+      "index": 22,
+      "id": "school",
+      "en": "School",
+      "ar": "مدرسة",
+      "group": "school",
+      "display_ar": "مدرسة",
+      "display_en": "School"
+    },
+    {
+      "index": 23,
+      "id": "sorry",
+      "en": "Sorry",
+      "ar": "آسف",
+      "group": "sorry",
+      "display_ar": "آسف",
+      "display_en": "Sorry"
+    },
+    {
+      "index": 24,
+      "id": "thanks",
+      "en": "Thanks",
+      "ar": "شكرًا",
+      "group": "thanks",
+      "display_ar": "شكرًا",
+      "display_en": "Thanks"
+    },
+    {
+      "index": 25,
+      "id": "whatisyourname",
+      "en": "What is your name",
+      "ar": "اسمك إيه",
+      "group": "whatisyourname",
+      "display_ar": "اسمك إيه",
+      "display_en": "What is your name"
+    },
+    {
+      "index": 26,
+      "id": "where",
+      "en": "Where",
+      "ar": "فين",
+      "group": "where",
+      "display_ar": "فين",
+      "display_en": "Where"
+    }
+  ]
+}
