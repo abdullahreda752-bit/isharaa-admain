@@ -1,0 +1,458 @@
+[
+ {
+  "index": 0,
+  "id": "3amel eh",
+  "group": "eg_3amel eh",
+  "display_ar": "عامل إيه",
+  "display_en": "3amel eh",
+  "confirmed": true
+ },
+ {
+  "index": 1,
+  "id": "3ieb",
+  "group": "eg_3ieb",
+  "display_ar": "عيب",
+  "display_en": "3ieb",
+  "confirmed": true
+ },
+ {
+  "index": 2,
+  "id": "3rabia",
+  "group": "eg_3rabia",
+  "display_ar": "عربية",
+  "display_en": "3rabia",
+  "confirmed": true
+ },
+ {
+  "index": 3,
+  "id": "3waz",
+  "group": "eg_3waz",
+  "display_ar": "عاوز",
+  "display_en": "3waz",
+  "confirmed": true
+ },
+ {
+  "index": 4,
+  "id": "akhoia",
+  "group": "eg_akhoia",
+  "display_ar": "أخويا",
+  "display_en": "akhoia",
+  "confirmed": true
+ },
+ {
+  "index": 5,
+  "id": "alam",
+  "group": "eg_alam",
+  "display_ar": "ألم",
+  "display_en": "alam",
+  "confirmed": true
+ },
+ {
+  "index": 6,
+  "id": "bhab",
+  "group": "eg_bhab",
+  "display_ar": "بحب",
+  "display_en": "bhab",
+  "confirmed": true
+ },
+ {
+  "index": 7,
+  "id": "bkrh",
+  "group": "eg_bkrh",
+  "display_ar": "بكره",
+  "display_en": "bkrh",
+  "confirmed": true
+ },
+ {
+  "index": 8,
+  "id": "bsor3a",
+  "group": "eg_bsor3a",
+  "display_ar": "بسرعة",
+  "display_en": "bsor3a",
+  "confirmed": true
+ },
+ {
+  "index": 9,
+  "id": "delwaty",
+  "group": "eg_delwaty",
+  "display_ar": "دلوقتي",
+  "display_en": "delwaty",
+  "confirmed": true
+ },
+ {
+  "index": 10,
+  "id": "docktor",
+  "group": "eg_docktor",
+  "display_ar": "دكتور",
+  "display_en": "docktor",
+  "confirmed": true
+ },
+ {
+  "index": 11,
+  "id": "efrdha",
+  "group": "eg_efrdha",
+  "display_ar": "افرضها",
+  "display_en": "efrdha",
+  "confirmed": true
+ },
+ {
+  "index": 12,
+  "id": "ehtrem nfsk",
+  "group": "eg_ehtrem nfsk",
+  "display_ar": "احترم نفسك",
+  "display_en": "ehtrem nfsk",
+  "confirmed": true
+ },
+ {
+  "index": 13,
+  "id": "elnhrda",
+  "group": "eg_elnhrda",
+  "display_ar": "النهاردة",
+  "display_en": "elnhrda",
+  "confirmed": true
+ },
+ {
+  "index": 14,
+  "id": "ermy wra dhrk",
+  "group": "eg_ermy wra dhrk",
+  "display_ar": "ارمي ورا ضهرك",
+  "display_en": "ermy wra dhrk",
+  "confirmed": true
+ },
+ {
+  "index": 15,
+  "id": "fatan",
+  "group": "eg_fatan",
+  "display_ar": "فتان",
+  "display_en": "fatan",
+  "confirmed": true
+ },
+ {
+  "index": 16,
+  "id": "fe sark",
+  "group": "eg_fe sark",
+  "display_ar": "في سرك",
+  "display_en": "fe sark",
+  "confirmed": true
+ },
+ {
+  "index": 17,
+  "id": "flos",
+  "group": "eg_flos",
+  "display_ar": "فلوس",
+  "display_en": "flos",
+  "confirmed": true
+ },
+ {
+  "index": 18,
+  "id": "fokk many",
+  "group": "eg_fokk many",
+  "display_ar": "فكّ ماني",
+  "display_en": "fokk many",
+  "confirmed": true
+ },
+ {
+  "index": 19,
+  "id": "gomma",
+  "group": "eg_gomma",
+  "display_ar": "جمعة",
+  "display_en": "gomma",
+  "confirmed": true
+ },
+ {
+  "index": 20,
+  "id": "harmy",
+  "group": "eg_harmy",
+  "display_ar": "حرامي",
+  "display_en": "harmy",
+  "confirmed": true
+ },
+ {
+  "index": 21,
+  "id": "hba hba",
+  "group": "eg_hba hba",
+  "display_ar": "حبة حبة",
+  "display_en": "hba hba",
+  "confirmed": true
+ },
+ {
+  "index": 22,
+  "id": "helw awy",
+  "group": "eg_helw awy",
+  "display_ar": "حلو أوي",
+  "display_en": "helw awy",
+  "confirmed": true
+ },
+ {
+  "index": 23,
+  "id": "hta hta",
+  "group": "eg_hta hta",
+  "display_ar": "حتة حتة",
+  "display_en": "hta hta",
+  "confirmed": true
+ },
+ {
+  "index": 24,
+  "id": "kdab",
+  "group": "eg_kdab",
+  "display_ar": "كداب",
+  "display_en": "kdab",
+  "confirmed": true
+ },
+ {
+  "index": 25,
+  "id": "khaif",
+  "group": "eg_khaif",
+  "display_ar": "خايف",
+  "display_en": "khaif",
+  "confirmed": true
+ },
+ {
+  "index": 26,
+  "id": "khaly balk",
+  "group": "eg_khaly balk",
+  "display_ar": "خلي بالك",
+  "display_en": "khaly balk",
+  "confirmed": true
+ },
+ {
+  "index": 27,
+  "id": "khatbty",
+  "group": "eg_khatbty",
+  "display_ar": "خطيبتي",
+  "display_en": "khatbty",
+  "confirmed": true
+ },
+ {
+  "index": 28,
+  "id": "kolya",
+  "group": "eg_kolya",
+  "display_ar": "كلية",
+  "display_en": "kolya",
+  "confirmed": true
+ },
+ {
+  "index": 29,
+  "id": "ktab",
+  "group": "eg_ktab",
+  "display_ar": "كتاب",
+  "display_en": "ktab",
+  "confirmed": true
+ },
+ {
+  "index": 30,
+  "id": "mafish",
+  "group": "eg_mafish",
+  "display_ar": "مفيش",
+  "display_en": "mafish",
+  "confirmed": true
+ },
+ {
+  "index": 31,
+  "id": "makar",
+  "group": "eg_makar",
+  "display_ar": "مكار",
+  "display_en": "makar",
+  "confirmed": true
+ },
+ {
+  "index": 32,
+  "id": "manzel",
+  "group": "eg_manzel",
+  "display_ar": "منزل",
+  "display_en": "manzel",
+  "confirmed": true
+ },
+ {
+  "index": 33,
+  "id": "mash mashy",
+  "group": "eg_mash mashy",
+  "display_ar": "ماش ماشي",
+  "display_en": "mash mashy",
+  "confirmed": true
+ },
+ {
+  "index": 34,
+  "id": "mashy",
+  "group": "eg_mashy",
+  "display_ar": "ماشي",
+  "display_en": "mashy",
+  "confirmed": true
+ },
+ {
+  "index": 35,
+  "id": "meraty",
+  "group": "eg_meraty",
+  "display_ar": "مراتي",
+  "display_en": "meraty",
+  "confirmed": true
+ },
+ {
+  "index": 36,
+  "id": "mohands",
+  "group": "eg_mohands",
+  "display_ar": "مهندس",
+  "display_en": "mohands",
+  "confirmed": true
+ },
+ {
+  "index": 37,
+  "id": "moshwash",
+  "group": "eg_moshwash",
+  "display_ar": "مشوش",
+  "display_en": "moshwash",
+  "confirmed": true
+ },
+ {
+  "index": 38,
+  "id": "msh 3waz",
+  "group": "eg_msh 3waz",
+  "display_ar": "مش عاوز",
+  "display_en": "msh 3waz",
+  "confirmed": true
+ },
+ {
+  "index": 39,
+  "id": "oda",
+  "group": "eg_oda",
+  "display_ar": "أوضة",
+  "display_en": "oda",
+  "confirmed": true
+ },
+ {
+  "index": 40,
+  "id": "sabhl elkheer",
+  "group": "eg_sabhl elkheer",
+  "display_ar": "صباح الخير",
+  "display_en": "sabhl elkheer",
+  "confirmed": true
+ },
+ {
+  "index": 41,
+  "id": "sabhlala",
+  "group": "eg_sabhlala",
+  "display_ar": "صبح على خير",
+  "display_en": "sabhlala",
+  "confirmed": true
+ },
+ {
+  "index": 42,
+  "id": "sadak",
+  "group": "eg_sadak",
+  "display_ar": "صدق",
+  "display_en": "sadak",
+  "confirmed": true
+ },
+ {
+  "index": 43,
+  "id": "sahby",
+  "group": "eg_sahby",
+  "display_ar": "صاحبي",
+  "display_en": "sahby",
+  "confirmed": true
+ },
+ {
+  "index": 44,
+  "id": "sbak",
+  "group": "eg_sbak",
+  "display_ar": "سباك",
+  "display_en": "sbak",
+  "confirmed": true
+ },
+ {
+  "index": 45,
+  "id": "shar3",
+  "group": "eg_shar3",
+  "display_ar": "شارع",
+  "display_en": "shar3",
+  "confirmed": true
+ },
+ {
+  "index": 46,
+  "id": "shbak",
+  "group": "eg_shbak",
+  "display_ar": "شباك",
+  "display_en": "shbak",
+  "confirmed": true
+ },
+ {
+  "index": 47,
+  "id": "t3ban",
+  "group": "eg_t3ban",
+  "display_ar": "تعبان",
+  "display_en": "t3ban",
+  "confirmed": true
+ },
+ {
+  "index": 48,
+  "id": "tmam",
+  "group": "eg_tmam",
+  "display_ar": "تمام",
+  "display_en": "tmam",
+  "confirmed": true
+ },
+ {
+  "index": 49,
+  "id": "whashny",
+  "group": "eg_whashny",
+  "display_ar": "وحشني",
+  "display_en": "whashny",
+  "confirmed": true
+ },
+ {
+  "index": 50,
+  "id": "whda whda",
+  "group": "eg_whda whda",
+  "display_ar": "وحدة وحدة",
+  "display_en": "whda whda",
+  "confirmed": true
+ },
+ {
+  "index": 51,
+  "id": "y7takr",
+  "group": "eg_y7takr",
+  "display_ar": "يحتكر",
+  "display_en": "y7takr",
+  "confirmed": true
+ },
+ {
+  "index": 52,
+  "id": "yabky",
+  "group": "eg_yabky",
+  "display_ar": "يبكي",
+  "display_en": "yabky",
+  "confirmed": true
+ },
+ {
+  "index": 53,
+  "id": "yadhk",
+  "group": "eg_yadhk",
+  "display_ar": "يضحك",
+  "display_en": "yadhk",
+  "confirmed": true
+ },
+ {
+  "index": 54,
+  "id": "yallhwy",
+  "group": "eg_yallhwy",
+  "display_ar": "يا لهوي",
+  "display_en": "yallhwy",
+  "confirmed": true
+ },
+ {
+  "index": 55,
+  "id": "yshtm",
+  "group": "eg_yshtm",
+  "display_ar": "يشتم",
+  "display_en": "yshtm",
+  "confirmed": true
+ },
+ {
+  "index": 56,
+  "id": "ab",
+  "group": "eg_ab",
+  "display_ar": "أب",
+  "display_en": "ab",
+  "confirmed": true
+ }
+]

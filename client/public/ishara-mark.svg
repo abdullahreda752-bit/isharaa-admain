@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ishara">
+  <defs>
+    <linearGradient id="brand" x1="8" y1="5" x2="58" y2="61" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#118f83"/><stop offset="1" stop-color="#135e68"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#brand)"/>
+  <path d="M21 35v-7c0-2.4 3.7-2.8 4.2-.2l1 5.2V22.2c0-2.7 4.1-2.8 4.1-.1v10-13c0-2.7 4.1-2.7 4.1 0v13-9c0-2.7 4.1-2.7 4.1 0v11l1.7-3.3c1.1-2.1 4.9-.8 4.1 1.7l-2.4 7.8c-1.1 3.6-4.1 5.7-8.2 5.7h-2.8c-5.2 0-9.9-3.9-9.9-9.3V35Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/>
+  <path d="M13.5 20.5c1.3-2 3.1-3.6 5.3-4.7M50.5 20.5c-1.3-2-3.1-3.6-5.3-4.7" fill="none" stroke="#b8f0df" stroke-linecap="round" stroke-width="2.3"/>
+</svg>
